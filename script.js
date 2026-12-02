@@ -5272,6 +5272,11 @@ if (document.readyState === "loading") {
         button.setAttribute("aria-current", i === step ? "step" : "false");
       });
       setRailProgress(story, step / Math.max(1, panels.length - 1));
+      if (story._cfoMobileTitle) {
+        story._cfoMobileTitle.textContent =
+          buttons[step]?.querySelector('.cfo-story-segment-label')?.textContent?.trim() ||
+          panels[step]?.dataset.storyLabel || '';
+      }
       // Keep the selected chapter visible inside the phone's vertical rail.
       // Scroll only this small navigation list, never the whole document.
       if (mobileLayout() && previous !== step && buttons[step]) {
@@ -5414,10 +5419,55 @@ if (document.readyState === "loading") {
         }
       }
     }
+    // Mobile-only icon navigation: reuse the existing 4/6 story buttons,
+    // selection state, auto-preview and slide panels without touching desktop.
+    const mobileIconPaths = {
+      industries: [
+        ['M2 20h20', 'M4 20V9l6 3V7l6 3V4h4v16', 'M7 16h1', 'M12 16h1', 'M17 16h1'],
+        ['M3 7h12v10H3z', 'M15 11h4l3 3v3h-7', 'M7 17a2 2 0 1 0 4 0', 'M17 17a2 2 0 1 0 4 0'],
+        ['M4 20V5h16v15', 'M8 9h2', 'M14 9h2', 'M8 13h2', 'M14 13h2', 'M3 20h18'],
+        ['M5 19l4-4', 'M10 14l5-7 4-2-1 5-7 5-3-1z', 'M13 9l2 2', 'M7 17l-2 2', 'M4 14l-1 4 4-1']
+      ],
+      services: [
+        ['M11 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16', 'm17 17 4 4', 'm8 11 2 2 4-4'],
+        ['M3 3v18h18', 'm6 15 4-5 3 3 5-7'],
+        ['M3 20h18', 'M6 16V9', 'M11 16V5', 'M16 16v-4', 'm5-8 4-3 4 2 5-5'],
+        ['M4 4h16v16H4z', 'M8 16v-4', 'M12 16V8', 'M16 16v-6'],
+        ['M4 7h16', 'M4 12h16', 'M4 17h16', 'm8 4-3 3 3 3', 'm8 4-3 3 3 3'],
+        ['M3 10h18v10H3z', 'M12 10V4', 'M8 7l4-4 4 4', 'M7 15h10']
+      ]
+    };
     for (const story of roots) {
       story._cfoPanels = [...story.querySelectorAll("[data-story-step]")];
       story._cfoButtons = [...story.querySelectorAll("[data-story-go]")];
-      story._cfoButtons.forEach((button) => {
+      const navElement = story.querySelector('.cfo-story-nav');
+      if (navElement && !navElement.querySelector('.cfo-story-mobile-title')) {
+        const selectedTitle = document.createElement('div');
+        selectedTitle.className = 'cfo-story-mobile-title';
+        selectedTitle.setAttribute('aria-live', 'polite');
+        selectedTitle.setAttribute('aria-atomic', 'true');
+        navElement.appendChild(selectedTitle);
+        story._cfoMobileTitle = selectedTitle;
+      }
+      story._cfoButtons.forEach((button, iconIndex) => {
+        const commands = mobileIconPaths[story.id]?.[iconIndex];
+        if (commands && !button.querySelector('.cfo-story-mobile-icon')) {
+          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('viewBox', '0 0 24 24');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '1.7');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          svg.setAttribute('aria-hidden', 'true');
+          svg.classList.add('cfo-story-mobile-icon');
+          commands.forEach(d => {
+            const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+            path.setAttribute('d', d);
+            svg.appendChild(path);
+          });
+          button.insertBefore(svg, button.querySelector('.cfo-story-segment-label'));
+        }
         if (!button.querySelector(".cfo-story-chevron")) {
           const chevron = document.createElement("span");
           chevron.className = "cfo-story-chevron";

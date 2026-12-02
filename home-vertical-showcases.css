@@ -528,3 +528,283 @@
     scrollbar-width: thin !important;
   }
 }
+
+
+/* ========================================================================
+   PHONE ONLY — 4 Industries / 6 Services icon selector.
+   Keep original tab buttons, panels, timing and desktop/tablet layouts.
+   ======================================================================== */
+.home-page #industries .cfo-story-mobile-icon,
+.home-page #services .cfo-story-mobile-icon,
+.home-page #industries .cfo-story-mobile-title,
+.home-page #services .cfo-story-mobile-title { display: none; }
+
+@media (max-width: 600px) {
+  .home-page #industries.cfo-story.story-mobile .cfo-story-nav,
+  .home-page #services.cfo-story.story-mobile .cfo-story-nav {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    scrollbar-width: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress,
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress {
+    display: grid !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    align-items: stretch !important;
+    justify-content: stretch !important;
+    grid-template-rows: 56px !important;
+    gap: 6px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment {
+    position: relative !important;
+    display: flex !important;
+    flex: initial !important;
+    width: 100% !important;
+    height: 56px !important;
+    min-height: 0 !important;
+    max-height: 56px !important;
+    min-width: 0 !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 7px !important;
+    margin: 0 !important;
+    gap: 0 !important;
+    border: 1px solid #dce8f3 !important;
+    border-radius: 14px !important;
+    background: #f0f6fc !important;
+    color: #3676af !important;
+    box-shadow: none !important;
+    transform: none !important;
+    transition: background .2s, border-color .2s, box-shadow .2s !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment.is-active,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment.is-active {
+    color: #fff !important;
+    border-color: #1163aa !important;
+    background: #0b4a80 !important;
+    box-shadow: 0 4px 12px rgba(15,80,145,.16) !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment::before,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment::before,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment::after,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment::after,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-rail,
+  .home-page #services.cfo-story.story-mobile .cfo-story-rail,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress::before,
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress::before,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress::after,
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress::after,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-chevron,
+  .home-page #services.cfo-story.story-mobile .cfo-story-chevron,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment-line,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment-line,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment-label,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment-label {
+    display: none !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment .cfo-story-mobile-icon,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment .cfo-story-mobile-icon {
+    display: block !important;
+    flex: none !important;
+    width: 24px !important;
+    height: 24px !important;
+    color: inherit !important;
+    stroke: currentColor;
+  }
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment .cfo-story-mobile-icon {
+    width: 21px !important;
+    height: 21px !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-mobile-title,
+  .home-page #services.cfo-story.story-mobile .cfo-story-mobile-title {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-height: 52px !important;
+    padding: 10px 12px !important;
+    margin: 10px 0 0 !important;
+    border: 1px solid #dbe7f2 !important;
+    border-radius: 13px !important;
+    background: #f0f6fc !important;
+    color: #092951 !important;
+    text-align: center !important;
+    font-size: clamp(.88rem, 3.9vw, 1rem) !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+  }
+}
+
+/* 02 Dec — Phone-only icon navigation polish.
+   Preserve all original tabs/JS, slide content, and desktop/tablet styles. */
+@media (max-width: 600px) {
+  .home-page #industries.cfo-story.story-mobile .cfo-story-nav,
+  .home-page #services.cfo-story.story-mobile .cfo-story-nav {
+    min-width: 0 !important;
+    overflow: hidden !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress,
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress {
+    position: relative !important;
+    box-sizing: border-box !important;
+    display: grid !important;
+    flex-direction: initial !important;
+    grid-template-rows: 54px !important;
+    gap: 8px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 54px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    transform: none !important;
+    overflow: hidden !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; gap: 6px !important; }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress::before,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress::after,
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress::before,
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress::after {
+    content: none !important;
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    box-shadow: none !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-progress > .cfo-story-segment,
+  .home-page #services.cfo-story.story-mobile .cfo-story-progress > .cfo-story-segment {
+    position: relative !important;
+    isolation: isolate !important;
+    z-index: 1 !important;
+    display: flex !important;
+    flex: none !important;
+    box-sizing: border-box !important;
+    place-items: center !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 54px !important;
+    max-height: 54px !important;
+    height: 54px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    text-indent: 0 !important;
+    white-space: nowrap !important;
+  }
+  /* Hide all remnants of the old text/number rail, including active labels. */
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment .cfo-story-segment-label,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment .cfo-story-segment-label,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment.is-active .cfo-story-segment-label,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment.is-active .cfo-story-segment-label,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment .cfo-story-segment-line,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment .cfo-story-segment-line,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment .cfo-story-chevron,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment .cfo-story-chevron {
+    display: none !important;
+    visibility: hidden !important;
+    position: absolute !important;
+    width: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    font-size: 0 !important;
+    opacity: 0 !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment::before,
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment::after,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment::before,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment::after {
+    content: none !important;
+    display: none !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-segment > svg.cfo-story-mobile-icon,
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment > svg.cfo-story-mobile-icon {
+    position: relative !important;
+    z-index: 2 !important;
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: 23px !important;
+    height: 23px !important;
+    margin: 0 auto !important;
+    transform: none !important;
+    color: inherit !important;
+    opacity: 1 !important;
+  }
+  .home-page #services.cfo-story.story-mobile .cfo-story-segment > svg.cfo-story-mobile-icon {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  /* Dashboard/animated preview must remain inside the visual parent card. */
+  .home-page #industries.cfo-story.story-mobile .cfo-story-panel .feature-visual,
+  .home-page #services.cfo-story.story-mobile .cfo-story-panel .feature-visual {
+    position: relative !important;
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+    padding: 4px !important;
+    overflow: hidden !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-panel .feature-dashboard-embed,
+  .home-page #services.cfo-story.story-mobile .cfo-story-panel .feature-dashboard-embed {
+    position: relative !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    aspect-ratio: auto !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+  .home-page #industries.cfo-story.story-mobile .cfo-story-panel .feature-dashboard-frame,
+  .home-page #services.cfo-story.story-mobile .cfo-story-panel .feature-dashboard-frame {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: inherit !important;
+  }
+}

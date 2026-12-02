@@ -33,7 +33,7 @@
 .apply-hero-aside > p { color:rgba(255,255,255,.82); font-size:.91rem; line-height:1.7; margin:17px 0 22px; }
 .apply-aside-bottom { border-top:1px solid rgba(255,255,255,.16); padding-top:17px; display:flex; align-items:center; gap:9px; font-size:.8rem; color:rgba(255,255,255,.85); }
 .apply-aside-dot { width:7px; height:7px; background:#eeba7d; border-radius:50%; }
-.apply-form-section { padding:64px 0 84px; background:linear-gradient(180deg,#f5f7fa,#fff); }
+.apply-form-section { padding:64px 0 44px; background:linear-gradient(180deg,#f5f7fa,#fff); }
 .apply-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(230px,300px); gap:33px; align-items:start; }
 .apply-primary { min-width:0; }
 .apply-section-intro { margin-bottom:25px; }

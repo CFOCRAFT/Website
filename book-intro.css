@@ -92,7 +92,7 @@ body.booking-page {
 }
 /* Booking area: all original scheduling and validation styles preserved. */
 .intro-region {
-  padding: 67px 0 96px;
+  padding: 67px 0 42px;
   background:
     radial-gradient(
       circle at 95% 15%,

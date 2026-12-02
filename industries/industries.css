@@ -152,7 +152,7 @@ body.industry-page {
 .industry-pack svg { width: 92px; height: 26px; display: block; }
 
 /* ---------- Core section rhythm ---------- */
-.industry-section { padding: clamp(3.75rem, 7vw, 5.5rem) 0; background: var(--white); }
+.industry-section { padding: clamp(1rem, 2vw, 5.5rem) 0; background: var(--white); }
 .industry-section.industry-alt {
   background: var(--gray-100);
   border-top: 1px solid var(--gray-200);

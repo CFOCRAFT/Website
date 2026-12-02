@@ -1,5 +1,5 @@
 /* CFO CRAFT — Case studies 3D page ONLY. Navbar, hero and footer inherit site theme. */
-.case-studies-page .case3d-hero{padding:clamp(8rem,13vw,10rem) 0 clamp(4rem,6vw,5.5rem)}
+.case-studies-page .case3d-hero{padding: 7.5rem 0 3.75rem;}
 .case-studies-page .case3d-hero .resource-wrap{max-width:1440px!important}
 .case-studies-page .case3d-hero .resource-hero-copy{max-width:920px!important}
 .case-studies-page .case3d-eyebrow{display:inline-block;margin:0 0 1.15rem;color:#a6cbf7;font-size:.78rem;letter-spacing:.18em;font-weight:800;text-transform:uppercase}

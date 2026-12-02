@@ -808,3 +808,97 @@
     border-radius: inherit !important;
   }
 }
+
+/* 02 Dec — phone-only heading clearance beneath the sticky site navbar.
+   Scope: both homepage showcases only. Preserve tabs, panels and media. */
+@media (max-width: 600px) {
+  .home-page section#industries.cfo-story.story-mobile,
+  .home-page section#services.cfo-story.story-mobile {
+    scroll-margin-top: calc(var(--home-nav-offset, 76px) + 16px) !important;
+  }
+
+  .home-page #industries.cfo-story.story-mobile .cfo-story-inner,
+  .home-page #services.cfo-story.story-mobile .cfo-story-inner {
+    padding-top: 34px !important;
+  }
+
+  .home-page #industries.cfo-story.story-mobile .cfo-story-heading,
+  .home-page #services.cfo-story.story-mobile .cfo-story-heading {
+    scroll-margin-top: calc(var(--home-nav-offset, 76px) + 16px);
+  }
+}
+
+/* 02 Dec — Services only: mobile long-slide height and visibility correction.
+   Inherited desktop .story-enhanced constraints had capped the inner card at
+   780px and forced copy to scroll. Finance Diagnostic and Working Capital
+   need their full natural height. Industries and tablet/desktop unchanged. */
+@media (max-width: 600px) {
+  .home-page section#services.cfo-story.story-mobile,
+  .home-page #services.cfo-story.story-mobile > .cfo-story-pin {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    align-self: stretch !important;
+  }
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-stage {
+    position: relative !important;
+    display: block !important;
+    flex: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active,
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active.reverse {
+    position: relative !important;
+    inset: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    transform: none !important;
+  }
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active .feature-text {
+    display: block !important;
+    flex: 0 0 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding-block: 5px !important;
+  }
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active .feature-visual {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+    overflow: hidden !important;
+  }
+  /* On phones reveal the whole service copy immediately, rather than fading
+     individual list items while the panel is changing height. */
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active .feature-title,
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active .feature-desc,
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active .feature-list li,
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active .feature-link,
+  .home-page #services.cfo-story.story-enhanced.story-mobile .cfo-story-panel.is-active .feature-visual {
+    animation: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    filter: none !important;
+    clip-path: none !important;
+  }
+}

@@ -37,7 +37,7 @@
 .pricing-page .p-hero {
   background: linear-gradient(135deg, var(--dark-blue-gradient));
   color: var(--white);
-  padding: 9.5rem 0 9rem;
+  padding: 6.5rem 0 9rem;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -253,7 +253,7 @@
 
 /* Comparison */
 .pricing-page .cmp {
-  padding: 2.5rem 0;
+  padding: 1.5rem 0;
   background: var(--white);
 }
 

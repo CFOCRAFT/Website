@@ -105,7 +105,7 @@ body.about-page {
 
 /* ---------- Shared section rhythm ---------- */
 .about-section {
-  padding: clamp(2.8rem, 2vw, 5.25rem) 0;
+  padding: clamp(2rem, 2vw, 5.25rem) 0;
   background: var(--white);
 }
 .about-section.about-alt {
@@ -1472,5 +1472,47 @@ body.about-page {
     max-width: none;
     font-size: clamp(.98rem, 1.04vw, 1.1rem);
     text-wrap: wrap;
+  }
+}
+/* TEAM PAGE ONLY — Photo on right, details on left */
+.about-page[data-page="team"] .about-people > li {
+  position: relative;
+}
+
+.about-page[data-page="team"] .about-people > li > .about-avatar {
+  position: absolute;
+  top: 1.55rem;
+  left: 1.55rem;
+  width: 82px;
+  height: 82px;
+  margin: 0;
+}
+
+.about-page[data-page="team"] .about-people > li > h3,
+.about-page[data-page="team"] .about-people > li > .about-role-label,
+.about-page[data-page="team"] .about-people > li > .about-role-label + p {
+  padding-left: 100px;
+}
+
+.about-page[data-page="team"] .about-people > li > .about-role-label + p {
+  margin: 0 0 1rem;
+}
+
+/* Preserve the same arrangement on mobile */
+@media (max-width: 768px) {
+  .about-page[data-page="team"] .about-people > li {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .about-page[data-page="team"] .about-people > li > .about-avatar {
+    width: 76px;
+    height: 76px;
+  }
+
+  .about-page[data-page="team"] .about-people > li > h3,
+  .about-page[data-page="team"] .about-people > li > .about-role-label,
+  .about-page[data-page="team"] .about-people > li > .about-role-label + p {
+    padding-right: 92px;
   }
 }

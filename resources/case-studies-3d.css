@@ -1,5 +1,5 @@
 /* CFO CRAFT — Case studies 3D page ONLY. Navbar, hero and footer inherit site theme. */
-.case-studies-page .case3d-hero{padding: 7.5rem 0 3.75rem;}
+.case-studies-page .case3d-hero{padding: 5.5rem 0 2rem;}
 .case-studies-page .case3d-hero .resource-wrap{max-width:1440px!important}
 .case-studies-page .case3d-hero .resource-hero-copy{max-width:920px!important}
 .case-studies-page .case3d-eyebrow{display:inline-block;margin:0 0 1.15rem;color:#a6cbf7;font-size:.78rem;letter-spacing:.18em;font-weight:800;text-transform:uppercase}
@@ -104,4 +104,129 @@
     text-wrap: wrap;
   }
   body.case-studies-page .case3d-hero .resource-lede { max-width: none; }
+}
+
+/* =========================================================
+   CFO CRAFT — Case Studies
+   Reference: original balanced card design
+   Compact desktop fit without stretched text spacing
+   ========================================================= */
+
+.case-studies-page .case3d-detail {
+  display: none !important;
+}
+
+.case-studies-page .case3d-section {
+  min-height: 0;
+  scroll-margin-top: 90px;
+}
+
+@media (min-width: 901px) {
+  .case-studies-page .case3d-section {
+    padding: 22px 0 16px;
+  }
+
+  .case-studies-page .case3d-intro {
+    margin-bottom: 8px;
+  }
+
+  .case-studies-page .case3d-intro h2 {
+    font-size: clamp(1.5rem, 2.2vw, 2.1rem);
+    line-height: 1.16;
+  }
+
+  .case-studies-page .case3d-intro p {
+    margin-top: 4px;
+    font-size: 0.82rem;
+  }
+
+  /* Keep the original card proportions more closely */
+  .case-studies-page .case3d-perspective {
+    height: clamp(420px, calc(100svh - 300px), 475px);
+  }
+
+  .case-studies-page .case3d-card {
+    width: min(50vw, 845px);
+    height: calc(100% - 60px);
+    aspect-ratio: auto;
+    grid-template-columns: 52% 48%;
+  }
+
+  /* Balanced text spacing like the original design */
+  .case-studies-page .case3d-card-copy {
+    padding: clamp(15px, 1.45vw, 23px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    overflow: hidden;
+  }
+
+  .case-studies-page .case3d-card-heading {
+    margin-top: 0;
+    font-size: clamp(17px, 1.4vw, 23px);
+    line-height: 1.16;
+  }
+
+  .case-studies-page .case3d-card-lede {
+    font-size: clamp(10px, 0.76vw, 12px);
+    line-height: 1.38;
+  }
+
+  .case-studies-page .case3d-card-story {
+    margin-top: 0;
+    gap: 12px;
+  }
+
+  .case-studies-page .case3d-card-point {
+    margin: 0;
+    font-size: clamp(10px, 0.73vw, 12px);
+    line-height: 1.35;
+  }
+
+  .case-studies-page .case3d-card-point strong {
+    margin-bottom: 3px;
+  }
+
+  .case-studies-page .case3d-card-impact-row {
+    margin-top: 0;
+  }
+
+  .case-studies-page .case3d-card-impact {
+    padding: 9px 12px;
+    gap: 4px;
+    font-size: clamp(9px, 0.7vw, 11px);
+    line-height: 1.3;
+  }
+
+  .case-studies-page .case3d-controls {
+    margin-top: 8px;
+  }
+
+  .case-studies-page .case3d-count {
+    margin: 5px 0 0;
+  }
+}
+
+/* Medium desktop: provide more width for longer titles */
+@media (min-width: 901px) and (max-width: 1199px) {
+  .case-studies-page .case3d-card {
+    width: min(76vw, 790px);
+  }
+
+  .case-studies-page .case3d-card-copy {
+    padding: 14px 17px;
+    gap: 6px;
+  }
+
+  .case-studies-page .case3d-card-story {
+    gap: 8px;
+  }
+}
+
+/* Preserve existing tablet and mobile layout */
+@media (max-width: 900px) {
+  .case-studies-page .case3d-section {
+    padding-bottom: 24px;
+  }
 }

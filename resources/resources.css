@@ -58,7 +58,7 @@ body.resource-page {
 .resource-page .resource-hero {
   position: relative;
   overflow: hidden;
-  padding: 7.5rem 0 3.75rem;
+  padding: 6.5rem 0 2rem;
   background: linear-gradient(110deg, var(--dark-blue-gradient));
   color: var(--white);
 }
@@ -118,7 +118,7 @@ body.resource-page {
 
 /* Shared sections */
 .resource-page .resource-block {
-  padding: 2.5rem 0;
+  padding: 1rem 0;
 }
 .resource-page .resource-block.resource-white {
   background: var(--white);
@@ -545,8 +545,7 @@ body.resource-page {
   align-items: center;
   gap: 24px;
   flex-wrap: wrap;
-  padding-top: 3.4rem;
-  padding-bottom: 3.4rem;
+  padding-block: 2rem;
 }
 .resource-page .resource-cta h2 {
   max-width: 720px;

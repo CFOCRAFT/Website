@@ -2510,7 +2510,7 @@ h6,
    ========================================================================== */
 /* ===== FOOTER ===== */
 .footer {
-  padding: 4rem 0 0;
+  padding: 2.25rem 0 0;
   background: var(--white);
   border-top: 1px solid var(--gray-200);
 }
@@ -3884,6 +3884,7 @@ body.tool-page {
 /* ---------- Explanatory / reference blocks ---------- */
 .tool-page .read {
   padding: 4rem 24px;
+  padding-bottom: 32px;
   background:
     radial-gradient(circle at 8% 12%, rgba(166,203,247,.15), transparent 24%),
     var(--gray-100);
@@ -4039,8 +4040,8 @@ body.tool-page {
 
 /* ---------- Other tools: visual cards ---------- */
 .tool-page .more {
-  padding-top: 64px;
-  padding-bottom: 64px;
+  padding-top: 34px;
+  padding-bottom: 34px;
 }
 
 .tool-page .more h2 {

@@ -107,7 +107,7 @@
 @media (prefers-reduced-motion:reduce) { .apply-page * { scroll-behavior:auto !important; transition:none !important; animation:none !important; } }
 
 /* Hero-less page spacing. Retain original CFO CRAFT blue theme. */
-.apply-form-section { padding-top: 126px; }
+.apply-form-section { padding-top: 85px; }
 
 /* Red is reserved exclusively for the already-applied notification. */
 .apply-status.info {

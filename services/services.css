@@ -677,7 +677,7 @@ body.service-page {
 .service-final {
   position: relative;
   overflow: hidden;
-  padding: clamp(3.8rem, 6vw, 5rem) 0;
+  padding: clamp(2rem, 2.5vw, 5rem) 0;
   background: linear-gradient(135deg, var(--dark-blue-gradient));
   color: var(--white);
 }
